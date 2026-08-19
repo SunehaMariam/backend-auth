@@ -1,0 +1,35 @@
+[
+  {
+    "email": "sunehamariam0@gmail.com",
+    "password": "$2b$10$Fz45OOV854u6tZ5TFtUtwuGsEAQ746plyne17LuXfOLpNdXZUrFNi",
+    "month": "june",
+    "date": "6",
+    "year": "2023"
+  },
+  {
+    "email": "sunehamariam0@gmail.com",
+    "password": "$2b$10$JpyQ8Bzu1NiYQ9tV.kZz3OO8KZSPVYTj0M06Lf7epft4R0ACWF3cq",
+    "month": "june",
+    "date": "6",
+    "year": "2023",
+    "uname": "sueha"
+  },
+  {
+    "email": "sunehamariam0@gmail.com",
+    "password": "$2b$10$GT8/zr0JM7YTj.4DI4tD.OPWeQPtURRLNhfVqV3zcjfrTPQDf8Cpi",
+    "month": "june",
+    "date": "6",
+    "year": "2023",
+    "uname": "sueha",
+    "username": "suneha123"
+  },
+  {
+    "email": "suneha1234@gmail.com",
+    "password": "$2b$10$0H8h/ml6kMNUCUg71L7vLumB5DN5TJSRtycUwZ1519y1jt2Gn2OD.",
+    "month": "july",
+    "date": "13",
+    "year": "2014",
+    "uname": "suneha",
+    "username": "suneha123"
+  }
+]
